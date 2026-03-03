@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "full_name": "JetBrains/kotlin",
+    "description": "The Kotlin Programming Language",
+    "stargazers_count": 48000,
+    "language": "Kotlin"
+  },
+  {
+    "id": 2,
+    "full_name": "square/retrofit",
+    "description": "Type-safe HTTP client for Android and Java",
+    "stargazers_count": 42000,
+    "language": "Java"
+  },
+  {
+    "id": 3,
+    "full_name": "square/okhttp",
+    "description": "HTTP client for Android and Java applications",
+    "stargazers_count": 45000,
+    "language": "Java"
+  },
+  {
+    "id": 4,
+    "full_name": "android/compose-samples",
+    "description": "Official Jetpack Compose samples",
+    "stargazers_count": 18000,
+    "language": "Kotlin"
+  },
+  {
+    "id": 5,
+    "full_name": "google/gson",
+    "description": "A Java serialization/deserialization library",
+    "stargazers_count": 22000,
+    "language": "Java"
+  },
+  {
+    "id": 6,
+    "full_name": "Kotlin/kotlinx.coroutines",
+    "description": "Library support for Kotlin coroutines",
+    "stargazers_count": 14000,
+    "language": "Kotlin"
+  },
+  {
+    "id": 7,
+    "full_name": "Kotlin/kotlinx.serialization",
+    "description": "Kotlin multiplatform serialization library",
+    "stargazers_count": 9000,
+    "language": "Kotlin"
+  },
+  {
+    "id": 8,
+    "full_name": "coil-kt/coil",
+    "description": "Image loading library for Android backed by Kotlin coroutines",
+    "stargazers_count": 11000,
+    "language": "Kotlin"
+  },
+  {
+    "id": 9,
+    "full_name": "facebook/react",
+    "description": "A declarative, efficient, and flexible JavaScript library for building UIs",
+    "stargazers_count": 210000,
+    "language": "JavaScript"
+  },
+  {
+    "id": 10,
+    "full_name": "vuejs/core",
+    "description": "The Progressive JavaScript Framework",
+    "stargazers_count": 43000,
+    "language": "TypeScript"
+  },
+  {
+    "id": 11,
+    "full_name": "flutter/flutter",
+    "description": "UI toolkit for building natively compiled applications",
+    "stargazers_count": 160000,
+    "language": "Dart"
+  },
+  {
+    "id": 12,
+    "full_name": "spring-projects/spring-boot",
+    "description": "Spring Boot makes it easy to create stand-alone applications",
+    "stargazers_count": 70000,
+    "language": "Java"
+  },
+  {
+    "id": 13,
+    "full_name": "ktorio/ktor",
+    "description": "Framework for building asynchronous servers and clients",
+    "stargazers_count": 13000,
+    "language": "Kotlin"
+  },
+  {
+    "id": 14,
+    "full_name": "apache/kafka",
+    "description": "Distributed event streaming platform",
+    "stargazers_count": 26000,
+    "language": "Java"
+  },
+  {
+    "id": 15,
+    "full_name": "microsoft/vscode",
+    "description": "Visual Studio Code",
+    "stargazers_count": 160000,
+    "language": "TypeScript"
+  },
+  {
+    "id": 16,
+    "full_name": "pytorch/pytorch",
+    "description": "Tensors and Dynamic neural networks in Python",
+    "stargazers_count": 70000,
+    "language": "Python"
+  },
+  {
+    "id": 17,
+    "full_name": "numpy/numpy",
+    "description": "The fundamental package for scientific computing with Python",
+    "stargazers_count": 24000,
+    "language": "Python"
+  },
+  {
+    "id": 18,
+    "full_name": "psf/requests",
+    "description": "A simple HTTP library for Python",
+    "stargazers_count": 51000,
+    "language": "Python"
+  },
+  {
+    "id": 19,
+    "full_name": "golang/go",
+    "description": "The Go programming language",
+    "stargazers_count": 120000,
+    "language": "Go"
+  },
+  {
+    "id": 20,
+    "full_name": "rust-lang/rust",
+    "description": "Empowering everyone to build reliable and efficient software",
+    "stargazers_count": 90000,
+    "language": "Rust"
+  },
+  {
+    "id": 21,
+    "full_name": "android/architecture-samples",
+    "description": "A collection of samples to discuss and showcase different architectural tools",
+    "stargazers_count": 43000,
+    "language": "Kotlin"
+  },
+  {
+    "id": 22,
+    "full_name": "square/moshi",
+    "description": "A modern JSON library for Android and Java",
+    "stargazers_count": 9000,
+    "language": "Kotlin"
+  },
+  {
+    "id": 23,
+    "full_name": "tensorflow/tensorflow",
+    "description": "An end-to-end open source machine learning platform",
+    "stargazers_count": 180000,
+    "language": "C++"
+  },
+  {
+    "id": 24,
+    "full_name": "apple/swift",
+    "description": "The Swift Programming Language",
+    "stargazers_count": 65000,
+    "language": "Swift"
+  },
+  {
+    "id": 25,
+    "full_name": "mozilla/firefox",
+    "description": "The Firefox web browser",
+    "stargazers_count": 22000,
+    "language": "C++"
+  },
+  {
+    "id": 26,
+    "full_name": "denoland/deno",
+    "description": "A modern runtime for JavaScript and TypeScript",
+    "stargazers_count": 95000,
+    "language": "TypeScript"
+  },
+  {
+    "id": 27,
+    "full_name": "android/nowinandroid",
+    "description": "A fully functional Android app built entirely with Kotlin and Jetpack Compose",
+    "stargazers_count": 15000,
+    "language": "Kotlin"
+  },
+  {
+    "id": 28,
+    "full_name": "gradle/gradle",
+    "description": "Build automation tool",
+    "stargazers_count": 16000,
+    "language": "Java"
+  },
+  {
+    "id": 29,
+    "full_name": "postgres/postgres",
+    "description": "The PostgreSQL object-relational database system",
+    "stargazers_count": 14000,
+    "language": "C"
+  },
+  {
+    "id": 30,
+    "full_name": "redis/redis",
+    "description": "In-memory data structure store",
+    "stargazers_count": 60000,
+    "language": "C"
+  }
+]
